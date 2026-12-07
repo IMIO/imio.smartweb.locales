@@ -2,7 +2,7 @@ Changelog
 =========
 
 
-2.0.1 (unreleased)
+2.0.1 (2026-12-07)
 ------------------
 
 - Update translations: section move (drag / arrow keys), link block description,
