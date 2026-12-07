@@ -4,7 +4,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-10-26 14:49+0000\n"
+"POT-Creation-Date: 2026-12-07 14:21+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI +ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -429,11 +429,11 @@ msgstr ""
 msgid "Add/Remove news folder(s)"
 msgstr ""
 
-#: imio/smartweb/core/contents/blocks/link/content.py:36
+#: imio/smartweb/core/contents/blocks/link/content.py:42
 msgid "Additional icons"
 msgstr ""
 
-#: imio/smartweb/core/contents/blocks/link/content.py:40
+#: imio/smartweb/core/contents/blocks/link/content.py:46
 msgid "Additional link illustration icon"
 msgstr ""
 
@@ -477,15 +477,15 @@ msgid "Agriculture"
 msgstr ""
 
 #: imio/smartweb/core/contents/pages/page/content.py:17
-#: imio/smartweb/core/contents/pages/procedure/content.py:22
+#: imio/smartweb/core/contents/pages/procedure/content.py:24
 msgid "Align title with text"
 msgstr ""
 
-#: imio/smartweb/core/vocabularies.py:228
+#: imio/smartweb/core/vocabularies.py:246
 msgid "Align with main container"
 msgstr ""
 
-#: imio/smartweb/core/vocabularies.py:229
+#: imio/smartweb/core/vocabularies.py:247
 msgid "Align with text sections container (760px)"
 msgstr ""
 
@@ -552,11 +552,11 @@ msgstr ""
 msgid "Authentic sources"
 msgstr ""
 
-#: imio/events/core/contents/entity/content.py:71
+#: imio/events/core/contents/entity/content.py:91
 msgid "Authorize to bring event anywhere"
 msgstr ""
 
-#: imio/news/core/contents/entity/content.py:69
+#: imio/news/core/contents/entity/content.py:89
 msgid "Authorize to bring news anywhere"
 msgstr ""
 
@@ -637,11 +637,11 @@ msgstr ""
 msgid "Bottle bubbles"
 msgstr ""
 
-#: imio/smartweb/core/vocabularies.py:436
+#: imio/smartweb/core/vocabularies.py:454
 msgid "Bottom"
 msgstr ""
 
-#: imio/smartweb/core/contents/pages/procedure/content.py:38
+#: imio/smartweb/core/contents/pages/procedure/content.py:45
 msgid "Button label"
 msgstr ""
 
@@ -672,7 +672,7 @@ msgstr ""
 msgid "Cancel"
 msgstr ""
 
-#: imio/smartweb/core/vocabularies.py:749
+#: imio/smartweb/core/vocabularies.py:767
 msgid "Carousel"
 msgstr ""
 
@@ -681,7 +681,7 @@ msgstr ""
 msgid "Carousel view"
 msgstr ""
 
-#: imio/smartweb/core/vocabularies.py:245
+#: imio/smartweb/core/vocabularies.py:263
 msgid "Carre"
 msgstr ""
 
@@ -906,9 +906,9 @@ msgstr ""
 msgid "Choose your gallery layout mode"
 msgstr ""
 
-#: imio/directory/core/contents/entity/content.py:49
-#: imio/events/core/contents/entity/content.py:47
-#: imio/news/core/contents/entity/content.py:45
+#: imio/directory/core/contents/entity/content.py:69
+#: imio/events/core/contents/entity/content.py:67
+#: imio/news/core/contents/entity/content.py:65
 msgid "Choose zip codes for this entity"
 msgstr ""
 
@@ -1115,7 +1115,7 @@ msgstr ""
 msgid "Contact type is missing."
 msgstr ""
 
-#: imio/smartweb/core/vocabularies.py:465
+#: imio/smartweb/core/vocabularies.py:483
 msgid "Container (1296px)"
 msgstr ""
 
@@ -1123,7 +1123,7 @@ msgstr ""
 msgid "Content saved but could not be published."
 msgstr ""
 
-#: imio/smartweb/core/contents/sections/macros.pt:60
+#: imio/smartweb/core/contents/sections/macros.pt:70
 msgid "Contents"
 msgstr ""
 
@@ -1147,7 +1147,7 @@ msgstr ""
 msgid "Cover use case for sending data in odwb for a staging environment"
 msgstr ""
 
-#: imio/directory/policy/configure.zcml:59
+#: imio/directory/policy/configure.zcml:66
 msgid "Creates demo entities and contacts for imio.directory."
 msgstr ""
 
@@ -1191,11 +1191,11 @@ msgstr ""
 msgid "Define number of levels in menu navigation subsite"
 msgstr ""
 
-#: imio/smartweb/core/contents/sections/views.py:82
+#: imio/smartweb/core/contents/sections/views.py:85
 msgid "Define section size"
 msgstr ""
 
-#: imio/smartweb/core/contents/sections/macros.pt:132
+#: imio/smartweb/core/contents/sections/macros.pt:162
 msgid "Delete"
 msgstr ""
 
@@ -1205,9 +1205,9 @@ msgstr ""
 msgid "Description"
 msgstr ""
 
-#: imio/directory/core/contents/entity/content.py:33
-#: imio/events/core/contents/entity/content.py:31
-#: imio/news/core/contents/entity/content.py:29
+#: imio/directory/core/contents/entity/content.py:53
+#: imio/events/core/contents/entity/content.py:51
+#: imio/news/core/contents/entity/content.py:49
 msgid "Deutsch"
 msgstr ""
 
@@ -1215,7 +1215,7 @@ msgstr ""
 msgid "Directory SolR Core ID"
 msgstr ""
 
-#: imio/events/core/contents/entity/content.py:86
+#: imio/events/core/contents/entity/content.py:106
 msgid "Directory entities"
 msgstr ""
 
@@ -1312,13 +1312,17 @@ msgstr ""
 msgid "Don't display cropping action on react views"
 msgstr ""
 
+#: imio/smartweb/core/contents/sections/macros.pt:26
+msgid "Drag to move the section, or use the up / down arrow keys"
+msgstr ""
+
 #: imio/directory/core/vocabularies.py:109
 msgid "Drinking water point"
 msgstr ""
 
-#: imio/directory/core/contents/entity/content.py:28
-#: imio/events/core/contents/entity/content.py:26
-#: imio/news/core/contents/entity/content.py:24
+#: imio/directory/core/contents/entity/content.py:48
+#: imio/events/core/contents/entity/content.py:46
+#: imio/news/core/contents/entity/content.py:44
 msgid "Dutch"
 msgstr ""
 
@@ -1332,7 +1336,7 @@ msgstr ""
 msgid "E-Guichet campaign"
 msgstr ""
 
-#: imio/smartweb/core/contents/pages/procedure/content.py:29
+#: imio/smartweb/core/contents/pages/procedure/content.py:36
 msgid "E-Guichet procedure"
 msgstr ""
 
@@ -1352,7 +1356,7 @@ msgstr ""
 msgid "Economics"
 msgstr ""
 
-#: imio/smartweb/core/contents/sections/macros.pt:51
+#: imio/smartweb/core/contents/sections/macros.pt:61
 msgid "Edit"
 msgstr ""
 
@@ -1394,9 +1398,9 @@ msgstr ""
 msgid "Enabled"
 msgstr ""
 
-#: imio/directory/core/contents/entity/content.py:38
-#: imio/events/core/contents/entity/content.py:36
-#: imio/news/core/contents/entity/content.py:34
+#: imio/directory/core/contents/entity/content.py:58
+#: imio/events/core/contents/entity/content.py:56
+#: imio/news/core/contents/entity/content.py:54
 msgid "English"
 msgstr ""
 
@@ -1410,6 +1414,12 @@ msgstr ""
 msgid "Enter a Smartweb icon name to display its SVG preview."
 msgstr ""
 
+#: imio/directory/core/contents/entity/content.py:35
+#: imio/events/core/contents/entity/content.py:33
+#: imio/news/core/contents/entity/content.py:31
+msgid "Enter the address of a website, starting with https:// or http://"
+msgstr ""
+
 #: imio/smartweb/core/contents/sections/html/content.py:18
 msgid "Enter your HTML code directly here. It must be nested in tags such as: <code>&lt;p&gt;code&lt;/p&gt;</code>, <code>&lt;span&gt;code&lt;/span&gt;</code>, <code>&lt;div&gt;code&lt;/div&gt;</code>"
 msgstr ""
@@ -1418,7 +1428,7 @@ msgstr ""
 msgid "Entertainment"
 msgstr ""
 
-#: imio/directory/core/contents/entity/content.py:68
+#: imio/directory/core/contents/entity/content.py:88
 msgid "Entities that automatically populates this Entity with their contacts."
 msgstr ""
 
@@ -1541,7 +1551,7 @@ msgstr ""
 msgid "Exclude some content_types from search results"
 msgstr ""
 
-#: imio/smartweb/core/upgrades/upgrades.py:301
+#: imio/smartweb/core/upgrades/upgrades.py:303
 msgid "Exemple : https://COMMUNE.guichet-citoyen.be"
 msgstr ""
 
@@ -1732,9 +1742,9 @@ msgstr ""
 msgid "Free entry"
 msgstr ""
 
-#: imio/directory/core/contents/entity/content.py:23
-#: imio/events/core/contents/entity/content.py:21
-#: imio/news/core/contents/entity/content.py:19
+#: imio/directory/core/contents/entity/content.py:43
+#: imio/events/core/contents/entity/content.py:41
+#: imio/news/core/contents/entity/content.py:39
 msgid "French"
 msgstr ""
 
@@ -1746,12 +1756,12 @@ msgstr ""
 msgid "From"
 msgstr ""
 
-#: imio/smartweb/core/vocabularies.py:216
+#: imio/smartweb/core/vocabularies.py:234
 msgid "Full width"
 msgstr ""
 
 #: imio/smartweb/common/vocabularies.py:246
-#: imio/smartweb/core/vocabularies.py:748
+#: imio/smartweb/core/vocabularies.py:766
 msgid "Gallery"
 msgstr ""
 
@@ -1806,11 +1816,11 @@ msgstr ""
 msgid "Habitat and town planning"
 msgstr ""
 
-#: imio/smartweb/core/vocabularies.py:213
+#: imio/smartweb/core/vocabularies.py:231
 msgid "Half of width"
 msgstr ""
 
-#: imio/smartweb/core/vocabularies.py:453
+#: imio/smartweb/core/vocabularies.py:471
 msgid "Half page"
 msgstr ""
 
@@ -1862,7 +1872,7 @@ msgid "Hide the content of the section that will be displayed by clicking on the
 msgstr ""
 
 #: imio/smartweb/core/contents/sections/base.py:33
-#: imio/smartweb/core/contents/sections/macros.pt:32
+#: imio/smartweb/core/contents/sections/macros.pt:42
 msgid "Hide title"
 msgstr ""
 
@@ -1909,7 +1919,7 @@ msgstr ""
 msgid "Icon name"
 msgstr ""
 
-#: imio/smartweb/core/contents/blocks/link/content.py:26
+#: imio/smartweb/core/contents/blocks/link/content.py:32
 msgid "Icons"
 msgstr ""
 
@@ -1929,11 +1939,11 @@ msgstr ""
 msgid "If checked, display news folders titles in the carousel view."
 msgstr ""
 
-#: imio/events/core/contents/entity/content.py:72
+#: imio/events/core/contents/entity/content.py:92
 msgid "If selected, contributor of this entity can bring event in any agenda independently of agenda subscribing feature"
 msgstr ""
 
-#: imio/news/core/contents/entity/content.py:70
+#: imio/news/core/contents/entity/content.py:90
 msgid "If selected, contributor of this entity can bring news in any news folders independently of news folders subscribing feature"
 msgstr ""
 
@@ -1955,11 +1965,12 @@ msgstr ""
 msgid "If selected, this item will not appear in parent listing views"
 msgstr ""
 
-#: imio/smartweb/core/contents/blocks/link/content.py:24
+#: imio/smartweb/core/contents/blocks/link/content.py:30
 #: imio/smartweb/core/contents/sections/slide/content.py:40
 msgid "Image"
 msgstr ""
 
+#: imio/smartweb/core/contents/sections/macros.pt:133
 #: imio/smartweb/core/contents/sections/text/content.py:27
 msgid "Image alignment"
 msgstr ""
@@ -2052,11 +2063,11 @@ msgstr ""
 msgid "Instagram url for this news"
 msgstr ""
 
-#: imio/directory/policy/configure.zcml:41
+#: imio/directory/policy/configure.zcml:48
 msgid "Installs the imio.directory.policy add-on."
 msgstr ""
 
-#: imio/events/policy/configure.zcml:38
+#: imio/events/policy/configure.zcml:48
 msgid "Installs the imio.events.policy add-on."
 msgstr ""
 
@@ -2133,7 +2144,7 @@ msgstr ""
 msgid "Lead Image"
 msgstr ""
 
-#: imio/smartweb/core/vocabularies.py:434
+#: imio/smartweb/core/vocabularies.py:452
 msgid "Left"
 msgstr ""
 
@@ -2161,7 +2172,7 @@ msgstr ""
 msgid "Link block for a links section"
 msgstr ""
 
-#: imio/smartweb/core/contents/blocks/link/content.py:29
+#: imio/smartweb/core/contents/blocks/link/content.py:35
 msgid "Link illustration icon"
 msgstr ""
 
@@ -2193,15 +2204,15 @@ msgstr ""
 msgid "Links section for a page"
 msgstr ""
 
-#: imio/directory/core/contents/entity/content.py:56
+#: imio/directory/core/contents/entity/content.py:76
 msgid "List of contact categories values available for this entity (one per line)"
 msgstr ""
 
-#: imio/events/core/contents/entity/content.py:54
+#: imio/events/core/contents/entity/content.py:74
 msgid "List of events categories values available for this entity (one per line)"
 msgstr ""
 
-#: imio/news/core/contents/entity/content.py:52
+#: imio/news/core/contents/entity/content.py:72
 msgid "List of news categories values available for this entity (one per line)"
 msgstr ""
 
@@ -2215,7 +2226,7 @@ msgstr ""
 msgid "Logo"
 msgstr ""
 
-#: imio/smartweb/core/vocabularies.py:262
+#: imio/smartweb/core/vocabularies.py:280
 msgid "Logo and title"
 msgstr ""
 
@@ -2328,12 +2339,16 @@ msgstr ""
 msgid "Mobility"
 msgstr ""
 
-#: imio/smartweb/core/contents/sections/macros.pt:141
+#: imio/smartweb/core/contents/sections/macros.pt:171
 msgid "Modified"
 msgstr ""
 
 #: imio/smartweb/common/contact_utils.py:101
 msgid "Monday"
+msgstr ""
+
+#: imio/smartweb/core/contents/sections/macros.pt:32
+msgid "Move"
 msgstr ""
 
 #: imio/smartweb/policy/upgrades/configure.zcml:196
@@ -2419,7 +2434,7 @@ msgstr ""
 msgid "No preview"
 msgstr ""
 
-#: imio/smartweb/core/vocabularies.py:187
+#: imio/smartweb/core/vocabularies.py:205
 msgid "None"
 msgstr ""
 
@@ -2463,15 +2478,15 @@ msgstr ""
 msgid "Online participation url"
 msgstr ""
 
-#: imio/smartweb/core/contents/pages/procedure/content.py:50
+#: imio/smartweb/core/contents/pages/procedure/content.py:57
 msgid "Only one procedure field can be filled !"
 msgstr ""
 
-#: imio/smartweb/core/contents/blocks/link/content.py:41
+#: imio/smartweb/core/contents/blocks/link/content.py:47
 msgid "Only used in table view (takes precedence over image and over traditional icons)"
 msgstr ""
 
-#: imio/smartweb/core/contents/blocks/link/content.py:30
+#: imio/smartweb/core/contents/blocks/link/content.py:36
 msgid "Only used in table view (takes precedence over image)"
 msgstr ""
 
@@ -2586,7 +2601,7 @@ msgid "Password to consume I.A. Deliberations API"
 msgstr ""
 
 #: imio/smartweb/core/browser/controlpanel.py:66
-#: imio/smartweb/core/upgrades/upgrades.py:321
+#: imio/smartweb/core/upgrades/upgrades.py:323
 msgid "Password to consume e-guichet ideabox API (get Campaign, projects,...)"
 msgstr ""
 
@@ -2594,7 +2609,7 @@ msgstr ""
 msgid "Patch (Remove select2) eea.facetednavigation jquery"
 msgstr ""
 
-#: imio/smartweb/core/vocabularies.py:243
+#: imio/smartweb/core/vocabularies.py:261
 msgid "Paysage"
 msgstr ""
 
@@ -2662,7 +2677,7 @@ msgstr ""
 msgid "Populating agendas"
 msgstr ""
 
-#: imio/directory/core/contents/entity/content.py:67
+#: imio/directory/core/contents/entity/content.py:87
 msgid "Populating entities"
 msgstr ""
 
@@ -2682,7 +2697,7 @@ msgstr ""
 msgid "PortalPage content type icon"
 msgstr ""
 
-#: imio/smartweb/core/vocabularies.py:244
+#: imio/smartweb/core/vocabularies.py:262
 msgid "Portrait"
 msgstr ""
 
@@ -2733,7 +2748,7 @@ msgstr ""
 msgid "Procedure content type icon"
 msgstr ""
 
-#: imio/smartweb/core/contents/pages/procedure/content.py:34
+#: imio/smartweb/core/contents/pages/procedure/content.py:41
 msgid "Procedure url"
 msgstr ""
 
@@ -2758,7 +2773,7 @@ msgstr ""
 msgid "Publication"
 msgstr ""
 
-#: imio/smartweb/core/vocabularies.py:211
+#: imio/smartweb/core/vocabularies.py:229
 msgid "Quarter of width"
 msgstr ""
 
@@ -2794,7 +2809,7 @@ msgstr ""
 msgid "Refactoring scales : Define new scales available for two display modes : landscape and portrait"
 msgstr ""
 
-#: imio/smartweb/core/contents/sections/macros.pt:123
+#: imio/smartweb/core/contents/sections/macros.pt:153
 msgid "Refresh"
 msgstr ""
 
@@ -2897,7 +2912,7 @@ msgstr ""
 msgid "Rich text section for a page"
 msgstr ""
 
-#: imio/smartweb/core/vocabularies.py:435
+#: imio/smartweb/core/vocabularies.py:453
 msgid "Right"
 msgstr ""
 
@@ -2959,15 +2974,15 @@ msgstr ""
 msgid "Section alignment"
 msgstr ""
 
-#: imio/smartweb/core/contents/sections/views.py:67
+#: imio/smartweb/core/contents/sections/views.py:70
 msgid "Section modification date has been refreshed"
 msgstr ""
 
-#: imio/smartweb/core/contents/sections/views.py:53
+#: imio/smartweb/core/contents/sections/views.py:55
 msgid "Section title has been hidden"
 msgstr ""
 
-#: imio/smartweb/core/contents/sections/views.py:60
+#: imio/smartweb/core/contents/sections/views.py:63
 msgid "Section title has been shown"
 msgstr ""
 
@@ -3076,7 +3091,7 @@ msgstr ""
 msgid "Select entities where this contact will be displayed. Current entity will always be selected."
 msgstr ""
 
-#: imio/events/core/contents/entity/content.py:87
+#: imio/events/core/contents/entity/content.py:107
 msgid "Select entity/ies from which you want to link contacts on your events."
 msgstr ""
 
@@ -3100,7 +3115,7 @@ msgstr ""
 msgid "Select the image resolution to use"
 msgstr ""
 
-#: imio/smartweb/core/contents/sections/macros.pt:70
+#: imio/smartweb/core/contents/sections/macros.pt:80
 msgid "Select view"
 msgstr ""
 
@@ -3176,12 +3191,16 @@ msgstr ""
 msgid "Set some restrictions in control panel"
 msgstr ""
 
-#: imio/smartweb/core/contents/pages/procedure/content.py:39
+#: imio/smartweb/core/contents/pages/procedure/content.py:46
 msgid "Set the label of the button that opens the procedure"
 msgstr ""
 
 #: imio/smartweb/core/behaviors/categorization.py:17
 msgid "Show category or topic"
+msgstr ""
+
+#: imio/smartweb/core/contents/blocks/link/content.py:23
+msgid "Show description"
 msgstr ""
 
 #: imio/smartweb/core/contents/sections/collection/content.py:74
@@ -3200,7 +3219,7 @@ msgstr ""
 msgid "Show items publication date"
 msgstr ""
 
-#: imio/smartweb/core/contents/sections/macros.pt:41
+#: imio/smartweb/core/contents/sections/macros.pt:51
 msgid "Show title"
 msgstr ""
 
@@ -3230,6 +3249,12 @@ msgstr ""
 
 #: imio/smartweb/core/profiles/default/types/imio.smartweb.SectionSlide.xml
 msgid "Slide section for a hero banner"
+msgstr ""
+
+#: imio/directory/core/contents/entity/content.py:111
+#: imio/events/core/contents/entity/content.py:119
+#: imio/news/core/contents/entity/content.py:100
+msgid "SmartWeb site URL"
 msgstr ""
 
 #: imio/smartweb/core/browser/controlpanel.py:225
@@ -3288,15 +3313,15 @@ msgstr ""
 msgid "Specific category"
 msgstr ""
 
-#: imio/directory/core/contents/entity/content.py:55
+#: imio/directory/core/contents/entity/content.py:75
 msgid "Specific contact categories"
 msgstr ""
 
-#: imio/events/core/contents/entity/content.py:53
+#: imio/events/core/contents/entity/content.py:73
 msgid "Specific events categories"
 msgstr ""
 
-#: imio/news/core/contents/entity/content.py:51
+#: imio/news/core/contents/entity/content.py:71
 msgid "Specific news categories"
 msgstr ""
 
@@ -3316,7 +3341,7 @@ msgstr ""
 msgid "Sports"
 msgstr ""
 
-#: imio/smartweb/core/vocabularies.py:464
+#: imio/smartweb/core/vocabularies.py:482
 msgid "Standard (760px)"
 msgstr ""
 
@@ -3477,7 +3502,7 @@ msgstr ""
 msgid "Theater and show"
 msgstr ""
 
-#: imio/smartweb/core/contents/pages/views.py:113
+#: imio/smartweb/core/contents/pages/views.py:115
 msgid "There is no section on this page."
 msgstr ""
 
@@ -3485,11 +3510,11 @@ msgstr ""
 msgid "There is no section on this procedure."
 msgstr ""
 
-#: imio/smartweb/core/vocabularies.py:212
+#: imio/smartweb/core/vocabularies.py:230
 msgid "Third of width"
 msgstr ""
 
-#: imio/smartweb/core/vocabularies.py:451
+#: imio/smartweb/core/vocabularies.py:469
 msgid "Third page"
 msgstr ""
 
@@ -3511,7 +3536,7 @@ msgstr ""
 msgid "This site uses cookies to provide you with an optimal experience (playing videos, displaying maps and content from social networks in particular)."
 msgstr ""
 
-#: imio/smartweb/core/vocabularies.py:215
+#: imio/smartweb/core/vocabularies.py:233
 msgid "Three quarter of width"
 msgstr ""
 
@@ -3559,11 +3584,11 @@ msgstr ""
 msgid "Title suggestions"
 msgstr ""
 
-#: imio/smartweb/core/vocabularies.py:437
+#: imio/smartweb/core/vocabularies.py:455
 msgid "Top"
 msgstr ""
 
-#: imio/smartweb/core/vocabularies.py:186
+#: imio/smartweb/core/vocabularies.py:204
 msgid "Topic"
 msgstr ""
 
@@ -3607,7 +3632,7 @@ msgstr ""
 msgid "Twitter url for this news"
 msgstr ""
 
-#: imio/smartweb/core/vocabularies.py:214
+#: imio/smartweb/core/vocabularies.py:232
 msgid "Two third of width"
 msgstr ""
 
@@ -3615,8 +3640,14 @@ msgstr ""
 msgid "Type"
 msgstr ""
 
-#: imio/smartweb/core/contents/blocks/link/content.py:22
+#: imio/smartweb/core/contents/blocks/link/content.py:28
 msgid "URL"
+msgstr ""
+
+#: imio/directory/core/contents/entity/content.py:112
+#: imio/events/core/contents/entity/content.py:120
+#: imio/news/core/contents/entity/content.py:101
+msgid "URL of the public SmartWeb site of this entity."
 msgstr ""
 
 #: imio/smartweb/core/contents/rest/campaign/content.py:33
@@ -3627,11 +3658,11 @@ msgstr ""
 msgid "URLs"
 msgstr ""
 
-#: imio/directory/policy/configure.zcml:50
+#: imio/directory/policy/configure.zcml:57
 msgid "Uninstalls the imio.directory.policy add-on."
 msgstr ""
 
-#: imio/events/policy/configure.zcml:47
+#: imio/events/policy/configure.zcml:57
 msgid "Uninstalls the imio.events.policy add-on."
 msgstr ""
 
@@ -4237,7 +4268,7 @@ msgid "Url"
 msgstr ""
 
 #: imio/smartweb/core/browser/controlpanel.py:46
-#: imio/smartweb/core/upgrades/upgrades.py:300
+#: imio/smartweb/core/upgrades/upgrades.py:302
 msgid "Url to e-guichet"
 msgstr ""
 
@@ -4284,7 +4315,7 @@ msgid "Username to consume I.A. Deliberations API"
 msgstr ""
 
 #: imio/smartweb/core/browser/controlpanel.py:58
-#: imio/smartweb/core/upgrades/upgrades.py:310
+#: imio/smartweb/core/upgrades/upgrades.py:312
 msgid "Username to consume e-guichet ideabox API (get Campaign, projects,...)"
 msgstr ""
 
@@ -4324,7 +4355,7 @@ msgstr ""
 msgid "View - News"
 msgstr ""
 
-#: imio/smartweb/core/vocabularies.py:466
+#: imio/smartweb/core/vocabularies.py:484
 msgid "Viewport (1920px)"
 msgstr ""
 
@@ -4365,7 +4396,7 @@ msgstr ""
 msgid "Whole day"
 msgstr ""
 
-#: imio/smartweb/core/contents/sections/macros.pt:83
+#: imio/smartweb/core/contents/sections/macros.pt:93
 msgid "Width"
 msgstr ""
 
@@ -4410,7 +4441,7 @@ msgstr ""
 msgid "Young"
 msgstr ""
 
-#: imio/smartweb/core/subscribers.py:56
+#: imio/smartweb/core/subscribers.py:57
 msgid "Your Folder was a minisite but this behaviour has been disabled with this action"
 msgstr ""
 
@@ -4446,9 +4477,9 @@ msgstr ""
 msgid "Youtube video URL"
 msgstr ""
 
-#: imio/directory/core/contents/entity/content.py:48
-#: imio/events/core/contents/entity/content.py:46
-#: imio/news/core/contents/entity/content.py:44
+#: imio/directory/core/contents/entity/content.py:68
+#: imio/events/core/contents/entity/content.py:66
+#: imio/news/core/contents/entity/content.py:64
 msgid "Zip codes and cities"
 msgstr ""
 
@@ -4472,23 +4503,23 @@ msgstr ""
 msgid "iMio"
 msgstr ""
 
-#: imio/directory/policy/configure.zcml:41
+#: imio/directory/policy/configure.zcml:48
 msgid "imio.directory.policy"
 msgstr ""
 
-#: imio/directory/policy/configure.zcml:59
+#: imio/directory/policy/configure.zcml:66
 msgid "imio.directory.policy (Demo content)"
 msgstr ""
 
-#: imio/directory/policy/configure.zcml:50
+#: imio/directory/policy/configure.zcml:57
 msgid "imio.directory.policy (uninstall)"
 msgstr ""
 
-#: imio/events/policy/configure.zcml:38
+#: imio/events/policy/configure.zcml:48
 msgid "imio.events.policy"
 msgstr ""
 
-#: imio/events/policy/configure.zcml:47
+#: imio/events/policy/configure.zcml:57
 msgid "imio.events.policy (uninstall)"
 msgstr ""
 

@@ -5,7 +5,9 @@ Changelog
 2.0.1 (unreleased)
 ------------------
 
-- Nothing changed yet.
+- Update translations: section move (drag / arrow keys), link block description,
+  entity website URL and SmartWeb site URL
+  [thomlamb]
 
 
 2.0.0 (2026-11-19)
