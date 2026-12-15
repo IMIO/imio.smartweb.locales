@@ -1151,6 +1151,10 @@ msgstr "Erstellt Demo-Entitäten und Kontakte für imio.directory."
 msgid "Culture"
 msgstr "Kultur"
 
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:75
+msgid "Date"
+msgstr "Datum"
+
 #: imio/smartweb/core/browser/controlpanel.py:124
 msgid "Default directory view"
 msgstr "Standard-Verzeichnisansicht"
@@ -2370,6 +2374,10 @@ msgstr "Neuer Tab"
 msgid "Newcomer"
 msgstr "Neuling"
 
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:109
+msgid "Newer transactions"
+msgstr "Neuere Transaktionen"
+
 #: imio/smartweb/core/browser/controlpanel.py:118
 msgid "News SolR Core ID"
 msgstr "News SolR Core ID"
@@ -2431,6 +2439,10 @@ msgstr "Nein"
 msgid "No preview"
 msgstr "Keine Vorschau"
 
+#: imio/smartweb/core/browser/undo.py:129
+msgid "No transaction selected."
+msgstr "Keine Transaktion ausgewählt."
+
 #: imio/smartweb/core/vocabularies.py:205
 msgid "None"
 msgstr ""
@@ -2462,6 +2474,10 @@ msgstr "Anzahl der Elemente pro Batch (nur im Karussell-Modus)"
 #: imio/smartweb/core/contents/rest/events/content.py:30
 msgid "Number of items to display"
 msgstr "Anzahl der anzuzeigenden Elemente"
+
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:113
+msgid "Older transactions"
+msgstr "Ältere Transaktionen"
 
 #: imio/smartweb/core/contents/sections/events/macros.pt:25
 msgid "On"
@@ -3080,6 +3096,10 @@ msgstr "Wählen Sie die Agenda aus, die angezeigt werden soll"
 msgid "Select agendas where this event will be displayed. Current agenda is always selected."
 msgstr "Wählen Sie die Agenden aus, in denen dieses Ereignis angezeigt wird. Die aktuelle Agenda ist immer ausgewählt."
 
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:69
+msgid "Select all"
+msgstr "Alle auswählen"
+
 #: imio/smartweb/core/contents/sections/contact/content.py:25
 msgid "Select contacts. If you can't find contacts you want, make sure it exists in the directory and that its \"state\" is published."
 msgstr "Wählen Sie Kontakte aus. Wenn Sie die gewünschten Kontakte nicht finden können, stellen Sie sicher, dass sie im Verzeichnis vorhanden sind und ihr \"Status\" veröffentlicht ist."
@@ -3111,6 +3131,14 @@ msgstr "Organisatoren, Partner oder Sponsoren für diese Veranstaltung auswähle
 #: imio/smartweb/core/contents/sections/text/content.py:36
 msgid "Select the image resolution to use"
 msgstr "Die ursprüngliche Bildbreite wird beibehalten, wenn sie kleiner ist als die untenstehende Auswahl"
+
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:98
+msgid "Select this and newer"
+msgstr "Diese und neuere auswählen"
+
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:98
+msgid "Select this transaction and all newer transactions (above it)"
+msgstr "Diese Transaktion und alle neueren Transaktionen (darüber) auswählen"
 
 #: imio/smartweb/core/contents/sections/macros.pt:80
 msgid "Select view"
@@ -3479,6 +3507,10 @@ msgstr "Das in das Feld \"${field_title}\" hochgeladene Bild kann degradiert sei
 msgid "The item selected as the folder home page is :"
 msgstr "Das als Startseite des Ordners ausgewählte Element ist:"
 
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:35
+msgid "The selected transaction is no longer in the list. Please select it again."
+msgstr "Die ausgewählte Transaktion ist nicht mehr in der Liste. Bitte wählen Sie sie erneut aus."
+
 #: imio/smartweb/core/browser/controlpanel_siteadmin.py:284
 msgid "The sitemap configuration must list each authentic source exactly once."
 msgstr ""
@@ -3499,6 +3531,10 @@ msgstr "Die Postleitzahl darf nur Ziffern enthalten."
 msgid "Theater and show"
 msgstr "Theater und Show"
 
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:61
+msgid "There are no transactions that can be undone."
+msgstr "Es gibt keine Transaktionen, die rückgängig gemacht werden können."
+
 #: imio/smartweb/core/contents/pages/views.py:115
 msgid "There is no section on this page."
 msgstr "Auf dieser Seite gibt es keinen Abschnitt."
@@ -3514,6 +3550,10 @@ msgstr "Drittel der Breite"
 #: imio/smartweb/core/vocabularies.py:469
 msgid "Third page"
 msgstr "Drittel der Seite"
+
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:29
+msgid "This database does not support undo."
+msgstr "Diese Datenbank unterstützt das Rückgängigmachen nicht."
 
 #: imio/smartweb/common/privacy.py:70
 msgid "This feature requires cookies acceptation.<br/><a class=\"pat-plone-modal\" href=\"${consent_url}\">Review your cookies preferences</a>."
@@ -3611,6 +3651,14 @@ msgstr "Tourist"
 msgid "Trade Fair and Fair"
 msgstr "Handelsmesse und Messe"
 
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:42
+msgid "Transactions per page"
+msgstr "Transaktionen pro Seite"
+
+#: imio/smartweb/core/browser/undo.py:152
+msgid "Transactions undone."
+msgstr "Transaktionen rückgängig gemacht."
+
 #: imio/smartweb/common/contact_utils.py:102
 msgid "Tuesday"
 msgstr "Dienstag"
@@ -3654,6 +3702,26 @@ msgstr ""
 #: imio/directory/core/contents/contact/content.py:181
 msgid "URLs"
 msgstr "URLs"
+
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:16
+msgid "Undo changes made to the database. A transaction can only be undone if the objects it modified have not been changed since."
+msgstr "Änderungen an der Datenbank rückgängig machen. Eine Transaktion kann nur rückgängig gemacht werden, wenn die von ihr geänderten Objekte seitdem nicht mehr verändert wurden."
+
+#: imio/smartweb/core/browser/undo.py:142
+msgid "Undo failed: ${error}"
+msgstr "Rückgängigmachen fehlgeschlagen: ${error}"
+
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:120
+msgid "Undo selected transactions"
+msgstr "Ausgewählte Transaktionen rückgängig machen"
+
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:15
+msgid "Undo transactions"
+msgstr "Transaktionen rückgängig machen"
+
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:24
+msgid "Undoing a transaction does not update the Solr index: the affected contents may need to be reindexed afterwards."
+msgstr "Das Rückgängigmachen einer Transaktion aktualisiert den Solr-Index nicht: Die betroffenen Inhalte müssen danach eventuell neu indexiert werden."
 
 #: imio/directory/policy/configure.zcml:57
 msgid "Uninstalls the imio.directory.policy add-on."
@@ -4306,6 +4374,10 @@ msgstr ""
 #: imio/directory/core/vocabularies.py:110
 msgid "Useful numbers"
 msgstr "Nützliche Nummern"
+
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:76
+msgid "User"
+msgstr "Benutzer"
 
 #: imio/smartweb/core/browser/controlpanel.py:205
 msgid "Username to consume I.A. Deliberations API"
