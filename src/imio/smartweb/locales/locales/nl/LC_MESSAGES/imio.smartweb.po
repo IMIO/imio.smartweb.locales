@@ -164,11 +164,7 @@ msgstr ""
 
 #: imio/smartweb/core/behaviors/configure.zcml:76
 msgid "Add a field to choose whether this message must be displayed in the e-guichet (@messages endpoint)."
-<<<<<<< HEAD
-msgstr ""
-=======
 msgstr "Voegt een veld toe om te kiezen of dit bericht in het e-guichet moet worden weergegeven (endpoint @messages)."
->>>>>>> origin/main
 
 #: imio/smartweb/policy/upgrades/configure.zcml:12
 msgid "Add caching configuration to registry"
@@ -348,11 +344,7 @@ msgstr ""
 
 #: imio/directory/core/upgrades/configure.zcml:69
 msgid "Add registry key to enable/disable RAM cache on @search endpoint"
-<<<<<<< HEAD
-msgstr ""
-=======
 msgstr "Registersleutel toevoegen om de RAM-cache op het @search-endpoint in/uit te schakelen"
->>>>>>> origin/main
 
 #: imio/news/core/upgrades/configure.zcml:92
 msgid "Add registry key to enable/disable RAM cache on @search endpoints"
@@ -419,11 +411,7 @@ msgstr ""
 
 #: imio/events/core/upgrades/configure.zcml:434
 msgid "Add whole_day, open_end and recurrence catalog metadata columns"
-<<<<<<< HEAD
-msgstr ""
-=======
 msgstr "Catalogusmetadatakolommen whole_day, open_end en recurrence toevoegen"
->>>>>>> origin/main
 
 #: imio/events/core/browser/bring_event_into_agendas/agendas.py:42
 #: imio/events/core/viewlets/event/button_to_bring_event.pt:3
@@ -437,19 +425,11 @@ msgstr "Kies de map(pen) waarin dit nieuws wordt weergegeven"
 
 #: imio/smartweb/core/contents/blocks/link/content.py:42
 msgid "Additional icons"
-<<<<<<< HEAD
-msgstr ""
-
-#: imio/smartweb/core/contents/blocks/link/content.py:46
-msgid "Additional link illustration icon"
-msgstr ""
-=======
 msgstr "Extra iconen"
 
 #: imio/smartweb/core/contents/blocks/link/content.py:46
 msgid "Additional link illustration icon"
 msgstr "Extra pictogram voor linkillustratie"
->>>>>>> origin/main
 
 #: imio/smartweb/common/interfaces.py:40
 #: imio/smartweb/common/vocabularies.py:241
@@ -997,11 +977,7 @@ msgstr "Stadsproject"
 
 #: imio/smartweb/core/widgets/svg_upload_input.pt:16
 msgid "Clear"
-<<<<<<< HEAD
-msgstr ""
-=======
 msgstr "Wissen"
->>>>>>> origin/main
 
 #: imio/smartweb/core/upgrades/configure.zcml:403
 msgid "Clear stale jscompilation for smartweb-webcomponents bundle"
@@ -1325,11 +1301,7 @@ msgstr "Toon rode duim"
 
 #: imio/smartweb/core/behaviors/eguichet_message.py:14
 msgid "Display this message in our e-guichet"
-<<<<<<< HEAD
-msgstr ""
-=======
 msgstr "Dit bericht weergeven in ons e-guichet"
->>>>>>> origin/main
 
 #: imio/smartweb/core/upgrades/configure.zcml:308
 msgid "Don't display cropping action on react views"
@@ -1337,11 +1309,7 @@ msgstr ""
 
 #: imio/smartweb/core/contents/sections/macros.pt:26
 msgid "Drag to move the section, or use the up / down arrow keys"
-<<<<<<< HEAD
-msgstr ""
-=======
 msgstr "Sleep om de sectie te verplaatsen, of gebruik de pijltoetsen omhoog / omlaag"
->>>>>>> origin/main
 
 #: imio/directory/core/vocabularies.py:109
 msgid "Drinking water point"
@@ -1369,11 +1337,7 @@ msgstr "E-Guichet procedure"
 
 #: imio/smartweb/core/behaviors/configure.zcml:76
 msgid "E-guichet message"
-<<<<<<< HEAD
-msgstr ""
-=======
 msgstr "E-guichet-bericht"
->>>>>>> origin/main
 
 #: imio/directory/core/contents/contact/content.py:131
 msgid "E-mail"
@@ -1443,21 +1407,13 @@ msgstr "Engelse vertalingen"
 
 #: imio/smartweb/core/browser/controlpanel.py:162
 msgid "Enter a Smartweb icon name to display its SVG preview."
-<<<<<<< HEAD
-msgstr ""
-=======
 msgstr "Voer de naam van een Smartweb-icoon in om de SVG-voorvertoning ervan weer te geven."
->>>>>>> origin/main
 
 #: imio/directory/core/contents/entity/content.py:35
 #: imio/events/core/contents/entity/content.py:33
 #: imio/news/core/contents/entity/content.py:31
 msgid "Enter the address of a website, starting with https:// or http://"
-<<<<<<< HEAD
-msgstr ""
-=======
 msgstr "Voer het adres van een website in, beginnend met https:// of http://"
->>>>>>> origin/main
 
 #: imio/smartweb/core/contents/sections/html/content.py:18
 msgid "Enter your HTML code directly here. It must be nested in tags such as: <code>&lt;p&gt;code&lt;/p&gt;</code>, <code>&lt;span&gt;code&lt;/span&gt;</code>, <code>&lt;div&gt;code&lt;/div&gt;</code>"
@@ -1578,11 +1534,7 @@ msgstr "Voorbeeld: winkel, dienst, verenigingslogo"
 
 #: imio/smartweb/core/browser/controlpanel.py:22
 msgid "Example : view.directory. If empty, the SVG file name will be used."
-<<<<<<< HEAD
-msgstr ""
-=======
 msgstr "Voorbeeld: view.directory. Indien leeg, wordt de naam van het SVG-bestand gebruikt."
->>>>>>> origin/main
 
 #: imio/smartweb/core/behaviors/listing.py:19
 msgid "Exclude from parent listing"
@@ -1961,11 +1913,7 @@ msgstr ""
 
 #: imio/smartweb/core/browser/controlpanel.py:21
 msgid "Icon name"
-<<<<<<< HEAD
-msgstr ""
-=======
 msgstr "Naam van het icoon"
->>>>>>> origin/main
 
 #: imio/smartweb/core/contents/blocks/link/content.py:32
 msgid "Icons"
@@ -2254,11 +2202,7 @@ msgstr "Sectie met links voor een pagina"
 
 #: imio/directory/core/contents/entity/content.py:76
 msgid "List of contact categories values available for this entity (one per line)"
-<<<<<<< HEAD
-msgstr ""
-=======
 msgstr "Lijst van de contactcategorieën die beschikbaar zijn voor deze entiteit (één per regel)"
->>>>>>> origin/main
 
 #: imio/events/core/contents/entity/content.py:74
 msgid "List of events categories values available for this entity (one per line)"
@@ -2401,11 +2345,7 @@ msgstr "Maandag"
 
 #: imio/smartweb/core/contents/sections/macros.pt:32
 msgid "Move"
-<<<<<<< HEAD
-msgstr ""
-=======
 msgstr "Verplaatsen"
->>>>>>> origin/main
 
 #: imio/smartweb/policy/upgrades/configure.zcml:196
 msgid "Move breadcrumbs before subsite navigation in portal header"
@@ -2488,11 +2428,7 @@ msgstr "Nee"
 
 #: imio/smartweb/core/widgets/svg_icon_preview_input.pt:14
 msgid "No preview"
-<<<<<<< HEAD
-msgstr ""
-=======
 msgstr "Geen voorbeeld"
->>>>>>> origin/main
 
 #: imio/smartweb/core/vocabularies.py:205
 msgid "None"
@@ -2544,11 +2480,7 @@ msgstr "Slechts één veld voor procedure kan worden ingevuld!"
 
 #: imio/smartweb/core/contents/blocks/link/content.py:47
 msgid "Only used in table view (takes precedence over image and over traditional icons)"
-<<<<<<< HEAD
-msgstr ""
-=======
 msgstr "Alleen gebruikt in de tabelweergave (heeft voorrang op afbeelding en op de klassieke iconen)"
->>>>>>> origin/main
 
 #: imio/smartweb/core/contents/blocks/link/content.py:36
 msgid "Only used in table view (takes precedence over image)"
@@ -2986,21 +2918,6 @@ msgstr ""
 
 #: imio/smartweb/core/browser/controlpanel.py:29
 msgid "SVG file"
-<<<<<<< HEAD
-msgstr ""
-
-#: imio/smartweb/core/browser/controlpanel.py:164
-msgid "SVG icon preview row"
-msgstr ""
-
-#: imio/smartweb/core/browser/controlpanel.py:161
-msgid "SVG icon preview rows"
-msgstr ""
-
-#: imio/smartweb/core/widgets/svg_upload_input.pt:23
-msgid "SVG uploaded"
-msgstr ""
-=======
 msgstr "SVG-bestand"
 
 #: imio/smartweb/core/browser/controlpanel.py:164
@@ -3014,7 +2931,6 @@ msgstr "Voorvertoning van SVG-iconen"
 #: imio/smartweb/core/widgets/svg_upload_input.pt:23
 msgid "SVG uploaded"
 msgstr "SVG geüpload"
->>>>>>> origin/main
 
 #: imio/smartweb/common/vocabularies.py:71
 msgid "Safety and prevention"
@@ -3273,11 +3189,7 @@ msgstr ""
 
 #: imio/smartweb/core/contents/pages/procedure/content.py:46
 msgid "Set the label of the button that opens the procedure"
-<<<<<<< HEAD
-msgstr ""
-=======
 msgstr "Het label instellen van de knop die de procedure opent"
->>>>>>> origin/main
 
 #: imio/smartweb/core/behaviors/categorization.py:17
 msgid "Show category or topic"
@@ -3285,11 +3197,7 @@ msgstr ""
 
 #: imio/smartweb/core/contents/blocks/link/content.py:23
 msgid "Show description"
-<<<<<<< HEAD
-msgstr ""
-=======
 msgstr "Beschrijving tonen"
->>>>>>> origin/main
 
 #: imio/smartweb/core/contents/sections/collection/content.py:74
 #: imio/smartweb/core/contents/sections/events/content.py:86
@@ -3343,11 +3251,7 @@ msgstr "Slide-sectie voor een heldenbanner"
 #: imio/events/core/contents/entity/content.py:119
 #: imio/news/core/contents/entity/content.py:100
 msgid "SmartWeb site URL"
-<<<<<<< HEAD
-msgstr ""
-=======
 msgstr "URL van de SmartWeb-site"
->>>>>>> origin/main
 
 #: imio/smartweb/core/browser/controlpanel.py:225
 msgid "Smartweb Settings"
@@ -3407,11 +3311,7 @@ msgstr "Specifieke categorie"
 
 #: imio/directory/core/contents/entity/content.py:75
 msgid "Specific contact categories"
-<<<<<<< HEAD
-msgstr ""
-=======
 msgstr "Specifieke contactcategorieën"
->>>>>>> origin/main
 
 #: imio/events/core/contents/entity/content.py:73
 msgid "Specific events categories"
@@ -3744,11 +3644,7 @@ msgstr "URL"
 #: imio/events/core/contents/entity/content.py:120
 #: imio/news/core/contents/entity/content.py:101
 msgid "URL of the public SmartWeb site of this entity."
-<<<<<<< HEAD
-msgstr ""
-=======
 msgstr "URL van de openbare SmartWeb-site van deze entiteit."
->>>>>>> origin/main
 
 #: imio/smartweb/core/contents/rest/campaign/content.py:33
 msgid "URL to propose a project"
@@ -4400,11 +4296,7 @@ msgstr "Gebruik imio.smartweb.ia.titles in plaats van IBasic voor imio.news.News
 
 #: imio/smartweb/policy/upgrades/configure.zcml:204
 msgid "Use lastBan ETag in caching configurations"
-<<<<<<< HEAD
-msgstr ""
-=======
 msgstr "lastBan-ETag gebruiken in de cacheconfiguraties"
->>>>>>> origin/main
 
 #: imio/smartweb/policy/upgrades/configure.zcml:172
 msgid "Use resourceRegistries ETag in caching configurations"
