@@ -2,7 +2,7 @@ Changelog
 =========
 
 
-2.0.2 (unreleased)
+2.0.2 (2026-12-15)
 ------------------
 
 - Add translations for the ``@@undo-transactions`` view (imio.smartweb.core)
