@@ -165,7 +165,11 @@ msgstr ""
 
 #: imio/smartweb/core/behaviors/configure.zcml:76
 msgid "Add a field to choose whether this message must be displayed in the e-guichet (@messages endpoint)."
+<<<<<<< HEAD
 msgstr ""
+=======
+msgstr "Fügt ein Feld hinzu, mit dem festgelegt werden kann, ob diese Nachricht im E-Guichet angezeigt werden soll (Endpunkt @messages)."
+>>>>>>> origin/main
 
 #: imio/smartweb/policy/upgrades/configure.zcml:12
 msgid "Add caching configuration to registry"
@@ -345,7 +349,11 @@ msgstr ""
 
 #: imio/directory/core/upgrades/configure.zcml:69
 msgid "Add registry key to enable/disable RAM cache on @search endpoint"
+<<<<<<< HEAD
 msgstr ""
+=======
+msgstr "Fügen Sie einen Registrierungsschlüssel hinzu, um den RAM-Cache auf dem @search-Endpunkt zu aktivieren/deaktivieren"
+>>>>>>> origin/main
 
 #: imio/news/core/upgrades/configure.zcml:92
 msgid "Add registry key to enable/disable RAM cache on @search endpoints"
@@ -412,7 +420,11 @@ msgstr ""
 
 #: imio/events/core/upgrades/configure.zcml:434
 msgid "Add whole_day, open_end and recurrence catalog metadata columns"
+<<<<<<< HEAD
 msgstr ""
+=======
+msgstr "Katalog-Metadatenspalten whole_day, open_end und recurrence hinzufügen"
+>>>>>>> origin/main
 
 #: imio/events/core/browser/bring_event_into_agendas/agendas.py:42
 #: imio/events/core/viewlets/event/button_to_bring_event.pt:3
@@ -426,11 +438,19 @@ msgstr "Wähle den (die) Ordner, in dem diese Nachricht angezeigt wird"
 
 #: imio/smartweb/core/contents/blocks/link/content.py:42
 msgid "Additional icons"
+<<<<<<< HEAD
 msgstr ""
 
 #: imio/smartweb/core/contents/blocks/link/content.py:46
 msgid "Additional link illustration icon"
 msgstr ""
+=======
+msgstr "Zusätzliche Icons"
+
+#: imio/smartweb/core/contents/blocks/link/content.py:46
+msgid "Additional link illustration icon"
+msgstr "Zusätzliches Link-Illustrations-Icon"
+>>>>>>> origin/main
 
 #: imio/smartweb/common/interfaces.py:40
 #: imio/smartweb/common/vocabularies.py:241
@@ -978,7 +998,11 @@ msgstr "Stadtpojekt"
 
 #: imio/smartweb/core/widgets/svg_upload_input.pt:16
 msgid "Clear"
+<<<<<<< HEAD
 msgstr ""
+=======
+msgstr "Entfernen"
+>>>>>>> origin/main
 
 #: imio/smartweb/core/upgrades/configure.zcml:403
 msgid "Clear stale jscompilation for smartweb-webcomponents bundle"
@@ -1205,7 +1229,7 @@ msgstr "Beschreibung"
 #: imio/events/core/contents/entity/content.py:51
 #: imio/news/core/contents/entity/content.py:49
 msgid "Deutsch"
-msgstr ""
+msgstr "Deutsch"
 
 #: imio/smartweb/core/browser/controlpanel.py:106
 msgid "Directory SolR Core ID"
@@ -1302,7 +1326,11 @@ msgstr "Rote Daumen anzeigen"
 
 #: imio/smartweb/core/behaviors/eguichet_message.py:14
 msgid "Display this message in our e-guichet"
+<<<<<<< HEAD
 msgstr ""
+=======
+msgstr "Diese Nachricht in unserem E-Guichet anzeigen"
+>>>>>>> origin/main
 
 #: imio/smartweb/core/upgrades/configure.zcml:308
 msgid "Don't display cropping action on react views"
@@ -1310,7 +1338,11 @@ msgstr ""
 
 #: imio/smartweb/core/contents/sections/macros.pt:26
 msgid "Drag to move the section, or use the up / down arrow keys"
+<<<<<<< HEAD
 msgstr ""
+=======
+msgstr "Ziehen Sie, um den Abschnitt zu verschieben, oder verwenden Sie die Pfeiltasten nach oben / unten"
+>>>>>>> origin/main
 
 #: imio/directory/core/vocabularies.py:109
 msgid "Drinking water point"
@@ -1320,7 +1352,7 @@ msgstr "Trinkwasserstelle"
 #: imio/events/core/contents/entity/content.py:46
 #: imio/news/core/contents/entity/content.py:44
 msgid "Dutch"
-msgstr ""
+msgstr "Niederländisch"
 
 #: imio/directory/core/contents/contact/content.py:282
 #: imio/events/core/contents/event/content.py:106
@@ -1338,7 +1370,11 @@ msgstr "E-Guichet-Verfahren"
 
 #: imio/smartweb/core/behaviors/configure.zcml:76
 msgid "E-guichet message"
+<<<<<<< HEAD
 msgstr ""
+=======
+msgstr "E-Guichet-Nachricht"
+>>>>>>> origin/main
 
 #: imio/directory/core/contents/contact/content.py:131
 msgid "E-mail"
@@ -1398,7 +1434,7 @@ msgstr "Aktiviert"
 #: imio/events/core/contents/entity/content.py:56
 #: imio/news/core/contents/entity/content.py:54
 msgid "English"
-msgstr ""
+msgstr "Englisch"
 
 #: imio/directory/core/contents/contact/content.py:265
 #: imio/events/core/contents/event/content.py:89
@@ -1408,13 +1444,21 @@ msgstr "Englische Übersetzungen"
 
 #: imio/smartweb/core/browser/controlpanel.py:162
 msgid "Enter a Smartweb icon name to display its SVG preview."
+<<<<<<< HEAD
 msgstr ""
+=======
+msgstr "Geben Sie den Namen eines Smartweb-Icons ein, um dessen SVG-Vorschau anzuzeigen."
+>>>>>>> origin/main
 
 #: imio/directory/core/contents/entity/content.py:35
 #: imio/events/core/contents/entity/content.py:33
 #: imio/news/core/contents/entity/content.py:31
 msgid "Enter the address of a website, starting with https:// or http://"
+<<<<<<< HEAD
 msgstr ""
+=======
+msgstr "Geben Sie die Adresse einer Website ein, beginnend mit https:// oder http://"
+>>>>>>> origin/main
 
 #: imio/smartweb/core/contents/sections/html/content.py:18
 msgid "Enter your HTML code directly here. It must be nested in tags such as: <code>&lt;p&gt;code&lt;/p&gt;</code>, <code>&lt;span&gt;code&lt;/span&gt;</code>, <code>&lt;div&gt;code&lt;/div&gt;</code>"
@@ -1535,7 +1579,11 @@ msgstr "Beispiel: Logo eines Ladens, Dienstes oder einer Vereinigung"
 
 #: imio/smartweb/core/browser/controlpanel.py:22
 msgid "Example : view.directory. If empty, the SVG file name will be used."
+<<<<<<< HEAD
 msgstr ""
+=======
+msgstr "Beispiel: view.directory. Wenn leer, wird der Name der SVG-Datei verwendet."
+>>>>>>> origin/main
 
 #: imio/smartweb/core/behaviors/listing.py:19
 msgid "Exclude from parent listing"
@@ -1742,7 +1790,7 @@ msgstr "Freier Eintritt"
 #: imio/events/core/contents/entity/content.py:41
 #: imio/news/core/contents/entity/content.py:39
 msgid "French"
-msgstr ""
+msgstr "Französisch"
 
 #: imio/smartweb/common/contact_utils.py:105
 msgid "Friday"
@@ -1914,7 +1962,11 @@ msgstr ""
 
 #: imio/smartweb/core/browser/controlpanel.py:21
 msgid "Icon name"
+<<<<<<< HEAD
 msgstr ""
+=======
+msgstr "Icon-Name"
+>>>>>>> origin/main
 
 #: imio/smartweb/core/contents/blocks/link/content.py:32
 msgid "Icons"
@@ -2203,7 +2255,11 @@ msgstr "Link-Abschnitt für eine Seite"
 
 #: imio/directory/core/contents/entity/content.py:76
 msgid "List of contact categories values available for this entity (one per line)"
+<<<<<<< HEAD
 msgstr ""
+=======
+msgstr "Liste der für diese Entität verfügbaren Kontaktkategorien (eine pro Zeile)"
+>>>>>>> origin/main
 
 #: imio/events/core/contents/entity/content.py:74
 msgid "List of events categories values available for this entity (one per line)"
@@ -2346,7 +2402,11 @@ msgstr "Montag"
 
 #: imio/smartweb/core/contents/sections/macros.pt:32
 msgid "Move"
+<<<<<<< HEAD
 msgstr ""
+=======
+msgstr "Verschieben"
+>>>>>>> origin/main
 
 #: imio/smartweb/policy/upgrades/configure.zcml:196
 msgid "Move breadcrumbs before subsite navigation in portal header"
@@ -2429,7 +2489,11 @@ msgstr "Nein"
 
 #: imio/smartweb/core/widgets/svg_icon_preview_input.pt:14
 msgid "No preview"
+<<<<<<< HEAD
 msgstr ""
+=======
+msgstr "Keine Vorschau"
+>>>>>>> origin/main
 
 #: imio/smartweb/core/vocabularies.py:205
 msgid "None"
@@ -2481,7 +2545,11 @@ msgstr "Nur ein Verfahrensfeld kann ausgefüllt werden !"
 
 #: imio/smartweb/core/contents/blocks/link/content.py:47
 msgid "Only used in table view (takes precedence over image and over traditional icons)"
+<<<<<<< HEAD
 msgstr ""
+=======
+msgstr "Nur in der Tabellenansicht verwendet (hat Vorrang vor dem Bild und vor den klassischen Icons)"
+>>>>>>> origin/main
 
 #: imio/smartweb/core/contents/blocks/link/content.py:36
 msgid "Only used in table view (takes precedence over image)"
@@ -2919,6 +2987,7 @@ msgstr ""
 
 #: imio/smartweb/core/browser/controlpanel.py:29
 msgid "SVG file"
+<<<<<<< HEAD
 msgstr ""
 
 #: imio/smartweb/core/browser/controlpanel.py:164
@@ -2932,6 +3001,21 @@ msgstr ""
 #: imio/smartweb/core/widgets/svg_upload_input.pt:23
 msgid "SVG uploaded"
 msgstr ""
+=======
+msgstr "SVG-Datei"
+
+#: imio/smartweb/core/browser/controlpanel.py:164
+msgid "SVG icon preview row"
+msgstr "SVG-Icon"
+
+#: imio/smartweb/core/browser/controlpanel.py:161
+msgid "SVG icon preview rows"
+msgstr "Vorschau der SVG-Icons"
+
+#: imio/smartweb/core/widgets/svg_upload_input.pt:23
+msgid "SVG uploaded"
+msgstr "SVG hochgeladen"
+>>>>>>> origin/main
 
 #: imio/smartweb/common/vocabularies.py:71
 msgid "Safety and prevention"
@@ -3190,7 +3274,11 @@ msgstr ""
 
 #: imio/smartweb/core/contents/pages/procedure/content.py:46
 msgid "Set the label of the button that opens the procedure"
+<<<<<<< HEAD
 msgstr ""
+=======
+msgstr "Beschriftung der Schaltfläche festlegen, die das Verfahren öffnet"
+>>>>>>> origin/main
 
 #: imio/smartweb/core/behaviors/categorization.py:17
 msgid "Show category or topic"
@@ -3198,7 +3286,11 @@ msgstr ""
 
 #: imio/smartweb/core/contents/blocks/link/content.py:23
 msgid "Show description"
+<<<<<<< HEAD
 msgstr ""
+=======
+msgstr "Beschreibung anzeigen"
+>>>>>>> origin/main
 
 #: imio/smartweb/core/contents/sections/collection/content.py:74
 #: imio/smartweb/core/contents/sections/events/content.py:86
@@ -3252,7 +3344,11 @@ msgstr "Folienschnitt für ein Hero-Banner"
 #: imio/events/core/contents/entity/content.py:119
 #: imio/news/core/contents/entity/content.py:100
 msgid "SmartWeb site URL"
+<<<<<<< HEAD
 msgstr ""
+=======
+msgstr "URL der SmartWeb-Website"
+>>>>>>> origin/main
 
 #: imio/smartweb/core/browser/controlpanel.py:225
 msgid "Smartweb Settings"
@@ -3312,7 +3408,11 @@ msgstr "Spezifische Kategorie"
 
 #: imio/directory/core/contents/entity/content.py:75
 msgid "Specific contact categories"
+<<<<<<< HEAD
 msgstr ""
+=======
+msgstr "Spezifische Kontaktkategorien"
+>>>>>>> origin/main
 
 #: imio/events/core/contents/entity/content.py:73
 msgid "Specific events categories"
@@ -3645,7 +3745,11 @@ msgstr "URL"
 #: imio/events/core/contents/entity/content.py:120
 #: imio/news/core/contents/entity/content.py:101
 msgid "URL of the public SmartWeb site of this entity."
+<<<<<<< HEAD
 msgstr ""
+=======
+msgstr "URL der öffentlichen SmartWeb-Website dieser Entität."
+>>>>>>> origin/main
 
 #: imio/smartweb/core/contents/rest/campaign/content.py:33
 msgid "URL to propose a project"
@@ -4297,7 +4401,11 @@ msgstr "Verwenden Sie imio.smartweb.ia.titles anstelle von IBasic für imio.news
 
 #: imio/smartweb/policy/upgrades/configure.zcml:204
 msgid "Use lastBan ETag in caching configurations"
+<<<<<<< HEAD
 msgstr ""
+=======
+msgstr "lastBan-ETag in den Caching-Konfigurationen verwenden"
+>>>>>>> origin/main
 
 #: imio/smartweb/policy/upgrades/configure.zcml:172
 msgid "Use resourceRegistries ETag in caching configurations"
@@ -4383,7 +4491,7 @@ msgstr "Warnung: Diese Optionen sind für Abschnitte nicht relevant und werden n
 #: imio/directory/core/vocabularies.py:94
 #: imio/news/core/contents/newsitem/content.py:89
 msgid "Website"
-msgstr "Website"  # No translation needed for "Website"
+msgstr "Website"
 
 #: imio/smartweb/common/contact_utils.py:103
 msgid "Wednesday"

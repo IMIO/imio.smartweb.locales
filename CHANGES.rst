@@ -2,11 +2,49 @@ Changelog
 =========
 
 
-1.1.50 (unreleased)
--------------------
+2.0.2 (unreleased)
+------------------
 
 - Add translations for the ``@@undo-transactions`` view (imio.smartweb.core)
   [remdub]
+
+
+2.0.1 (2026-12-07)
+------------------
+
+- Update translations: section move (drag / arrow keys), link block description,
+  entity website URL and SmartWeb site URL
+  [thomlamb]
+
+
+2.0.0 (2026-11-19)
+------------------
+
+- WEB-4533 : Migrate to PEP 420 native namespaces (setuptools 81 / Plone 6.2)
+  [bsuttor]
+
+
+1.1.51 (2026-10-27)
+-------------------
+
+- Add some translations for smartweb instances
+  [boulch]
+
+- Update translations
+  [boulch]
+
+
+1.1.50 (2026-10-19)
+-------------------
+
+- Add some translations for smartweb instances
+  [boulch]
+
+- Update translations
+  [boulch]
+
+- Colophon: rename ``IMIO`` msgid to ``iMio``
+  [thomlamb]
 
 
 1.1.49 (2026-10-02)
