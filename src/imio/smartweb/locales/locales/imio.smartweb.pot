@@ -4,7 +4,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2026-12-07 14:21+0000\n"
+"POT-Creation-Date: 2026-12-15 08:02+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI +ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -35,11 +35,11 @@ msgid "<div class=\"section_error_txt\">Error in section : \"{}\" <a href=\"{}/e
 msgstr ""
 
 #: imio/smartweb/common/browser/privacy/form.py:31
-#: imio/smartweb/common/viewlets/privacy.pt:15
+#: imio/smartweb/common/viewlets/privacy.pt:20
 msgid "Accept all"
 msgstr ""
 
-#: imio/smartweb/common/viewlets/privacy.pt:15
+#: imio/smartweb/common/viewlets/privacy.pt:20
 msgid "Accept all cookies"
 msgstr ""
 
@@ -576,7 +576,7 @@ msgstr ""
 msgid "Available taxonomies"
 msgstr ""
 
-#: imio/smartweb/core/viewlets/navigation.py:85
+#: imio/smartweb/core/viewlets/navigation.py:98
 msgid "Back"
 msgstr ""
 
@@ -1026,7 +1026,7 @@ msgid "Click to preview content (without editor actions)."
 msgstr ""
 
 #: imio/smartweb/common/ia/widgets/suggested_ia_titles_input.pt:36
-#: imio/smartweb/core/viewlets/navigation.py:88
+#: imio/smartweb/core/viewlets/navigation.py:101
 #: imio/smartweb/core/widgets/suggested_ia_titles_input.pt:36
 msgid "Close"
 msgstr ""
@@ -1132,6 +1132,7 @@ msgid "Cookies choice"
 msgstr ""
 
 #: imio/smartweb/common/viewlets/colophon.pt:19
+#: imio/smartweb/common/viewlets/privacy.pt:1
 msgid "Cookies preferences"
 msgstr ""
 
@@ -1153,6 +1154,10 @@ msgstr ""
 
 #: imio/smartweb/common/vocabularies.py:62
 msgid "Culture"
+msgstr ""
+
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:75
+msgid "Date"
 msgstr ""
 
 #: imio/smartweb/core/browser/controlpanel.py:124
@@ -1791,6 +1796,7 @@ msgstr ""
 msgid "Get priory on related news for these specifics news."
 msgstr ""
 
+#: imio/smartweb/core/browser/overrides/plone.app.layout.viewlets.sections.pt:30
 #: imio/smartweb/core/viewlets/minisite_link.pt:8
 msgid "Go to ${url}${icon}"
 msgstr ""
@@ -2373,6 +2379,10 @@ msgstr ""
 msgid "Newcomer"
 msgstr ""
 
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:109
+msgid "Newer transactions"
+msgstr ""
+
 #: imio/smartweb/core/browser/controlpanel.py:118
 msgid "News SolR Core ID"
 msgstr ""
@@ -2434,6 +2444,10 @@ msgstr ""
 msgid "No preview"
 msgstr ""
 
+#: imio/smartweb/core/browser/undo.py:129
+msgid "No transaction selected."
+msgstr ""
+
 #: imio/smartweb/core/vocabularies.py:205
 msgid "None"
 msgstr ""
@@ -2464,6 +2478,10 @@ msgstr ""
 #: imio/smartweb/core/contents/rest/directory/content.py:25
 #: imio/smartweb/core/contents/rest/events/content.py:30
 msgid "Number of items to display"
+msgstr ""
+
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:113
+msgid "Older transactions"
 msgstr ""
 
 #: imio/smartweb/core/contents/sections/events/macros.pt:25
@@ -2777,7 +2795,7 @@ msgstr ""
 msgid "Quarter of width"
 msgstr ""
 
-#: imio/smartweb/core/viewlets/navigation.py:175
+#: imio/smartweb/core/viewlets/navigation.py:188
 msgid "Quick access"
 msgstr ""
 
@@ -2793,11 +2811,11 @@ msgstr ""
 msgid "Read documentation"
 msgstr ""
 
-#: imio/smartweb/common/viewlets/privacy.pt:16
+#: imio/smartweb/common/viewlets/privacy.pt:21
 msgid "Read more and manage cookies settings"
 msgstr ""
 
-#: imio/smartweb/common/viewlets/privacy.pt:16
+#: imio/smartweb/common/viewlets/privacy.pt:21
 msgid "Read more and manage settings"
 msgstr ""
 
@@ -2814,11 +2832,11 @@ msgid "Refresh"
 msgstr ""
 
 #: imio/smartweb/common/browser/privacy/form.py:37
-#: imio/smartweb/common/viewlets/privacy.pt:23
+#: imio/smartweb/common/viewlets/privacy.pt:28
 msgid "Refuse all"
 msgstr ""
 
-#: imio/smartweb/common/viewlets/privacy.pt:23
+#: imio/smartweb/common/viewlets/privacy.pt:28
 msgid "Refuse all cookies"
 msgstr ""
 
@@ -3083,6 +3101,10 @@ msgstr ""
 msgid "Select agendas where this event will be displayed. Current agenda is always selected."
 msgstr ""
 
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:69
+msgid "Select all"
+msgstr ""
+
 #: imio/smartweb/core/contents/sections/contact/content.py:25
 msgid "Select contacts. If you can't find contacts you want, make sure it exists in the directory and that its \"state\" is published."
 msgstr ""
@@ -3113,6 +3135,14 @@ msgstr ""
 
 #: imio/smartweb/core/contents/sections/text/content.py:36
 msgid "Select the image resolution to use"
+msgstr ""
+
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:98
+msgid "Select this and newer"
+msgstr ""
+
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:98
+msgid "Select this transaction and all newer transactions (above it)"
 msgstr ""
 
 #: imio/smartweb/core/contents/sections/macros.pt:80
@@ -3482,6 +3512,10 @@ msgstr ""
 msgid "The item selected as the folder home page is :"
 msgstr ""
 
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:35
+msgid "The selected transaction is no longer in the list. Please select it again."
+msgstr ""
+
 #: imio/smartweb/core/browser/controlpanel_siteadmin.py:284
 msgid "The sitemap configuration must list each authentic source exactly once."
 msgstr ""
@@ -3502,6 +3536,10 @@ msgstr ""
 msgid "Theater and show"
 msgstr ""
 
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:61
+msgid "There are no transactions that can be undone."
+msgstr ""
+
 #: imio/smartweb/core/contents/pages/views.py:115
 msgid "There is no section on this page."
 msgstr ""
@@ -3518,6 +3556,10 @@ msgstr ""
 msgid "Third page"
 msgstr ""
 
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:29
+msgid "This database does not support undo."
+msgstr ""
+
 #: imio/smartweb/common/privacy.py:70
 msgid "This feature requires cookies acceptation.<br/><a class=\"pat-plone-modal\" href=\"${consent_url}\">Review your cookies preferences</a>."
 msgstr ""
@@ -3532,7 +3574,7 @@ msgstr ""
 msgid "This information is used for search results redirection"
 msgstr ""
 
-#: imio/smartweb/common/viewlets/privacy.pt:5
+#: imio/smartweb/common/viewlets/privacy.pt:10
 msgid "This site uses cookies to provide you with an optimal experience (playing videos, displaying maps and content from social networks in particular)."
 msgstr ""
 
@@ -3614,6 +3656,14 @@ msgstr ""
 msgid "Trade Fair and Fair"
 msgstr ""
 
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:42
+msgid "Transactions per page"
+msgstr ""
+
+#: imio/smartweb/core/browser/undo.py:152
+msgid "Transactions undone."
+msgstr ""
+
 #: imio/smartweb/common/contact_utils.py:102
 msgid "Tuesday"
 msgstr ""
@@ -3656,6 +3706,26 @@ msgstr ""
 
 #: imio/directory/core/contents/contact/content.py:181
 msgid "URLs"
+msgstr ""
+
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:16
+msgid "Undo changes made to the database. A transaction can only be undone if the objects it modified have not been changed since."
+msgstr ""
+
+#: imio/smartweb/core/browser/undo.py:142
+msgid "Undo failed: ${error}"
+msgstr ""
+
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:120
+msgid "Undo selected transactions"
+msgstr ""
+
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:15
+msgid "Undo transactions"
+msgstr ""
+
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:24
+msgid "Undoing a transaction does not update the Solr index: the affected contents may need to be reindexed afterwards."
 msgstr ""
 
 #: imio/directory/policy/configure.zcml:57
@@ -4308,6 +4378,10 @@ msgstr ""
 
 #: imio/directory/core/vocabularies.py:110
 msgid "Useful numbers"
+msgstr ""
+
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:76
+msgid "User"
 msgstr ""
 
 #: imio/smartweb/core/browser/controlpanel.py:205

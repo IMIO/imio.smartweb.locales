@@ -5,7 +5,8 @@ Changelog
 2.0.2 (unreleased)
 ------------------
 
-- Nothing changed yet.
+- Add translations for the ``@@undo-transactions`` view (imio.smartweb.core)
+  [remdub]
 
 
 2.0.1 (2026-12-07)

@@ -29,11 +29,11 @@ msgid "<div class=\"section_error_txt\">Error in section : \"{}\" <a href=\"{}/e
 msgstr "<div class=\"section_error_txt\">Fout in sectie: \"{}\" <a href=\"{}/edit\">[bewerken]</a></div>"
 
 #: imio/smartweb/common/browser/privacy/form.py:31
-#: imio/smartweb/common/viewlets/privacy.pt:15
+#: imio/smartweb/common/viewlets/privacy.pt:20
 msgid "Accept all"
 msgstr "Alles accepteren"
 
-#: imio/smartweb/common/viewlets/privacy.pt:15
+#: imio/smartweb/common/viewlets/privacy.pt:20
 msgid "Accept all cookies"
 msgstr "Alle cookies accepteren"
 
@@ -570,7 +570,7 @@ msgstr "Beschikbare nieuwsmap(pen)"
 msgid "Available taxonomies"
 msgstr "Beschikbare taxonomieën"
 
-#: imio/smartweb/core/viewlets/navigation.py:85
+#: imio/smartweb/core/viewlets/navigation.py:98
 msgid "Back"
 msgstr "Terug"
 
@@ -1020,7 +1020,7 @@ msgid "Click to preview content (without editor actions)."
 msgstr "Klik om inhoud te bekijken (zonder editoracties)."
 
 #: imio/smartweb/common/ia/widgets/suggested_ia_titles_input.pt:36
-#: imio/smartweb/core/viewlets/navigation.py:88
+#: imio/smartweb/core/viewlets/navigation.py:101
 #: imio/smartweb/core/widgets/suggested_ia_titles_input.pt:36
 msgid "Close"
 msgstr "Sluiten"
@@ -1126,6 +1126,7 @@ msgid "Cookies choice"
 msgstr "Cookiekeuze"
 
 #: imio/smartweb/common/viewlets/colophon.pt:19
+#: imio/smartweb/common/viewlets/privacy.pt:1
 msgid "Cookies preferences"
 msgstr "Cookievoorkeuren"
 
@@ -1148,6 +1149,10 @@ msgstr "Maakt demo-entiteiten en -contacten voor imio.directory."
 #: imio/smartweb/common/vocabularies.py:62
 msgid "Culture"
 msgstr "Cultuur"
+
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:75
+msgid "Date"
+msgstr "Datum"
 
 #: imio/smartweb/core/browser/controlpanel.py:124
 msgid "Default directory view"
@@ -1785,6 +1790,7 @@ msgstr "Krijg voorrang op gerelateerde agenda voor deze specifieke evenementen."
 msgid "Get priory on related news for these specifics news."
 msgstr "Krijg voorrang op gerelateerd nieuws voor deze specifieke nieuwsberichten."
 
+#: imio/smartweb/core/browser/overrides/plone.app.layout.viewlets.sections.pt:30
 #: imio/smartweb/core/viewlets/minisite_link.pt:8
 msgid "Go to ${url}${icon}"
 msgstr "Ga naar ${url}${icon}"
@@ -2367,6 +2373,10 @@ msgstr "Nieuw tabblad"
 msgid "Newcomer"
 msgstr "Nieuwkomer"
 
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:109
+msgid "Newer transactions"
+msgstr "Recentere transacties"
+
 #: imio/smartweb/core/browser/controlpanel.py:118
 msgid "News SolR Core ID"
 msgstr "ID van nieuws SolR-kern"
@@ -2428,6 +2438,10 @@ msgstr "Nee"
 msgid "No preview"
 msgstr "Geen voorbeeld"
 
+#: imio/smartweb/core/browser/undo.py:129
+msgid "No transaction selected."
+msgstr "Geen transactie geselecteerd."
+
 #: imio/smartweb/core/vocabularies.py:205
 msgid "None"
 msgstr ""
@@ -2459,6 +2473,10 @@ msgstr "Aantal items per batch (alleen voor carrouselmodus)"
 #: imio/smartweb/core/contents/rest/events/content.py:30
 msgid "Number of items to display"
 msgstr "Aantal items om weer te geven"
+
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:113
+msgid "Older transactions"
+msgstr "Oudere transacties"
 
 #: imio/smartweb/core/contents/sections/events/macros.pt:25
 msgid "On"
@@ -2771,7 +2789,7 @@ msgstr ""
 msgid "Quarter of width"
 msgstr "Kwart van de breedte"
 
-#: imio/smartweb/core/viewlets/navigation.py:175
+#: imio/smartweb/core/viewlets/navigation.py:188
 msgid "Quick access"
 msgstr "Snelle toegang"
 
@@ -2787,11 +2805,11 @@ msgstr "Selectie snelle toegang"
 msgid "Read documentation"
 msgstr "Documentatie lezen"
 
-#: imio/smartweb/common/viewlets/privacy.pt:16
+#: imio/smartweb/common/viewlets/privacy.pt:21
 msgid "Read more and manage cookies settings"
 msgstr "Meer informatie en cookie-instellingen beheren"
 
-#: imio/smartweb/common/viewlets/privacy.pt:16
+#: imio/smartweb/common/viewlets/privacy.pt:21
 msgid "Read more and manage settings"
 msgstr "Lees meer en beheer instellingen"
 
@@ -2808,11 +2826,11 @@ msgid "Refresh"
 msgstr "Vernieuwen"
 
 #: imio/smartweb/common/browser/privacy/form.py:37
-#: imio/smartweb/common/viewlets/privacy.pt:23
+#: imio/smartweb/common/viewlets/privacy.pt:28
 msgid "Refuse all"
 msgstr "Alles weigeren"
 
-#: imio/smartweb/common/viewlets/privacy.pt:23
+#: imio/smartweb/common/viewlets/privacy.pt:28
 msgid "Refuse all cookies"
 msgstr "Alle cookies weigeren"
 
@@ -3077,6 +3095,10 @@ msgstr "Selecteer agenda om weer te geven"
 msgid "Select agendas where this event will be displayed. Current agenda is always selected."
 msgstr "Selecteer agenda's waarop dit evenement zal worden weergegeven. De huidige agenda is altijd geselecteerd."
 
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:69
+msgid "Select all"
+msgstr "Alles selecteren"
+
 #: imio/smartweb/core/contents/sections/contact/content.py:25
 msgid "Select contacts. If you can't find contacts you want, make sure it exists in the directory and that its \"state\" is published."
 msgstr "Selecteer contacten. Als je de gewenste contacten niet kunt vinden, zorg er dan voor dat ze in het adresboek staan en dat de \"status\" is gepubliceerd."
@@ -3108,6 +3130,14 @@ msgstr "Selecteer de organisatoren, partners of sponsors van dit evenement"
 #: imio/smartweb/core/contents/sections/text/content.py:36
 msgid "Select the image resolution to use"
 msgstr "De oorspronkelijke breedte van de afbeelding blijft behouden als deze kleiner is dan de onderstaande keuze"
+
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:98
+msgid "Select this and newer"
+msgstr "Deze en recentere selecteren"
+
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:98
+msgid "Select this transaction and all newer transactions (above it)"
+msgstr "Deze transactie en alle recentere transacties (erboven) selecteren"
 
 #: imio/smartweb/core/contents/sections/macros.pt:80
 msgid "Select view"
@@ -3476,6 +3506,10 @@ msgstr "De afbeelding geüpload in het veld \"${field_title}\" kan worden versle
 msgid "The item selected as the folder home page is :"
 msgstr "Het geselecteerde item als startpagina van de map is:"
 
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:35
+msgid "The selected transaction is no longer in the list. Please select it again."
+msgstr "De geselecteerde transactie staat niet meer in de lijst. Selecteer ze opnieuw."
+
 #: imio/smartweb/core/browser/controlpanel_siteadmin.py:284
 msgid "The sitemap configuration must list each authentic source exactly once."
 msgstr ""
@@ -3496,6 +3530,10 @@ msgstr "De postcode mag alleen cijfers bevatten."
 msgid "Theater and show"
 msgstr "Theater en show"
 
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:61
+msgid "There are no transactions that can be undone."
+msgstr "Er zijn geen transacties die ongedaan kunnen worden gemaakt."
+
 #: imio/smartweb/core/contents/pages/views.py:115
 msgid "There is no section on this page."
 msgstr "Er is geen sectie op deze pagina."
@@ -3512,6 +3550,10 @@ msgstr "Derde van de breedte"
 msgid "Third page"
 msgstr "Derde pagina"
 
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:29
+msgid "This database does not support undo."
+msgstr "Deze database ondersteunt het ongedaan maken niet."
+
 #: imio/smartweb/common/privacy.py:70
 msgid "This feature requires cookies acceptation.<br/><a class=\"pat-plone-modal\" href=\"${consent_url}\">Review your cookies preferences</a>."
 msgstr "Deze functie vereist het accepteren van cookies.<br/><a class=\"pat-plone-modal\" href=\"${consent_url}\">Bekijk uw cookievoorkeuren</a>."
@@ -3526,7 +3568,7 @@ msgstr "Dit veld is verplicht als de inhoud beschikbaar moet zijn in deze taal"
 msgid "This information is used for search results redirection"
 msgstr "Deze informatie wordt gebruikt voor de omleiding van zoekresultaten"
 
-#: imio/smartweb/common/viewlets/privacy.pt:5
+#: imio/smartweb/common/viewlets/privacy.pt:10
 msgid "This site uses cookies to provide you with an optimal experience (playing videos, displaying maps and content from social networks in particular)."
 msgstr "Deze site maakt gebruik van cookies om u een optimale ervaring te bieden (het afspelen van video's, het weergeven van kaarten en inhoud van sociale netwerken in het bijzonder)."
 
@@ -3608,6 +3650,14 @@ msgstr "Toerist"
 msgid "Trade Fair and Fair"
 msgstr "Handelsbeurs en Kermis"
 
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:42
+msgid "Transactions per page"
+msgstr "Transacties per pagina"
+
+#: imio/smartweb/core/browser/undo.py:152
+msgid "Transactions undone."
+msgstr "Transacties ongedaan gemaakt."
+
 #: imio/smartweb/common/contact_utils.py:102
 msgid "Tuesday"
 msgstr "Dinsdag"
@@ -3651,6 +3701,26 @@ msgstr ""
 #: imio/directory/core/contents/contact/content.py:181
 msgid "URLs"
 msgstr "URL's"
+
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:16
+msgid "Undo changes made to the database. A transaction can only be undone if the objects it modified have not been changed since."
+msgstr "Wijzigingen in de database ongedaan maken. Een transactie kan enkel ongedaan worden gemaakt als de objecten die ze gewijzigd heeft sindsdien niet meer zijn aangepast."
+
+#: imio/smartweb/core/browser/undo.py:142
+msgid "Undo failed: ${error}"
+msgstr "Ongedaan maken mislukt: ${error}"
+
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:120
+msgid "Undo selected transactions"
+msgstr "Geselecteerde transacties ongedaan maken"
+
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:15
+msgid "Undo transactions"
+msgstr "Transacties ongedaan maken"
+
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:24
+msgid "Undoing a transaction does not update the Solr index: the affected contents may need to be reindexed afterwards."
+msgstr "Het ongedaan maken van een transactie werkt de Solr-index niet bij: de betrokken inhoud moet daarna mogelijk opnieuw geïndexeerd worden."
 
 #: imio/directory/policy/configure.zcml:57
 msgid "Uninstalls the imio.directory.policy add-on."
@@ -4303,6 +4373,10 @@ msgstr ""
 #: imio/directory/core/vocabularies.py:110
 msgid "Useful numbers"
 msgstr "Nuttige nummers"
+
+#: imio/smartweb/core/browser/templates/undo_transactions.pt:76
+msgid "User"
+msgstr "Gebruiker"
 
 #: imio/smartweb/core/browser/controlpanel.py:205
 msgid "Username to consume I.A. Deliberations API"
